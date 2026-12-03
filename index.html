@@ -54,6 +54,10 @@
   .btn.ghost { background: transparent; color: var(--accent-dark); border: 1.5px solid var(--accent); }
   .btn.ghost:hover { background: var(--soft); }
   .btn.small { padding: 9px 18px; font-size: .9rem; }
+  .nav-right { display: flex; align-items: center; gap: 14px; }
+  .ig { color: var(--accent-dark); display: inline-flex; padding: 6px; border-radius: 50%; transition: background .2s; }
+  .ig:hover { background: var(--soft); }
+  .ig-line a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 500; }
 
   .hero { text-align: center; padding: 56px 0 80px; }
   .hero p.lead { font-size: 1.2rem; }
@@ -134,7 +138,10 @@
 <nav>
   <div class="wrap">
     <a href="#" class="logo">Planned <span>&amp;</span> Posted</a>
-    <a href="https://forms.gle/Cpngmhyh1R3o48LX9" class="btn small" target="_blank" rel="noopener">Book a spot</a>
+    <div class="nav-right">
+      <a href="https://www.instagram.com/planned.and.posted/" class="ig" target="_blank" rel="noopener" aria-label="Planned &amp; Posted on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+  <a href="https://forms.gle/Cpngmhyh1R3o48LX9" class="btn small" target="_blank" rel="noopener">Book a spot</a>
+    </div>
   </div>
 </nav>
 
@@ -353,11 +360,12 @@
       <p><a class="btn" href="https://forms.gle/Cpngmhyh1R3o48LX9" target="_blank" rel="noopener">Book your spot</a></p>
       <p style="color:var(--muted);font-size:.9rem;margin-bottom:.3em">Questions first? Email us:</p>
       <p class="email"><a href="mailto:planned.and.posted@gmail.com">planned.and.posted@gmail.com</a></p>
+      <p class="ig-line"><a href="https://www.instagram.com/planned.and.posted/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg> Follow along @planned.and.posted</a></p>
     </div>
   </div>
 </section>
 
-<footer>© 2026 Planned &amp; Posted · Done-for-you content for wedding and creative small businesses</footer>
+<footer>© 2026 Planned &amp; Posted · Done-for-you content for wedding and creative small businesses · <a href="https://www.instagram.com/planned.and.posted/" target="_blank" rel="noopener">Instagram</a></footer>
 
 </body>
 </html>
