@@ -1,378 +1,1004 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Planned &amp; Posted | Done-for-you content for local businesses</title>
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:image" content="https://plannedandposted.github.io/planned-and-posted/icon-512.png">
-<meta name="description" content="A month of ready-to-post social posts, Google Business updates and customer emails, written in your voice, for local service businesses.">
-<meta property="og:title" content="Planned &amp; Posted">
-<meta property="og:description" content="Stay visible online. We'll write the posts.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #faf6f1;
-    --card: #ffffff;
-    --ink: #2b2523;
-    --muted: #6f6460;
-    --accent: #b0766a;
-    --accent-dark: #8e5a4f;
-    --line: #eadfd6;
-    --soft: #f3e9e1;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font: 400 17px/1.65 Inter, system-ui, -apple-system, sans-serif;
-  }
-  h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0 0 .5em; }
-  h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); }
-  h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); text-align: center; }
-  h3 { font-size: 1.6rem; }
-  p { margin: 0 0 1em; }
-  a { color: var(--accent-dark); }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-  section { padding: 72px 0; }
-  .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; color: var(--accent-dark); font-weight: 600; text-align: center; margin-bottom: .6em; }
-  .lead { color: var(--muted); font-size: 1.1rem; max-width: 640px; margin: 0 auto 1.5em; text-align: center; }
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Planned &amp; Posted | Done-for-you content for local businesses
+    </title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta
+      property="og:image"
+      content="https://plannedandposted.github.io/planned-and-posted/icon-512.png" />
+    <meta
+      name="description"
+      content="A month of ready-to-post social posts, Google Business updates and customer emails, written in your voice, for local service businesses." />
+    <meta property="og:title" content="Planned &amp; Posted" />
+    <meta
+      property="og:description"
+      content="Stay visible online. We'll write the posts." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #faf6f1;
+        --card: #ffffff;
+        --ink: #2b2523;
+        --muted: #6f6460;
+        --accent: #b0766a;
+        --accent-dark: #8e5a4f;
+        --line: #eadfd6;
+        --soft: #f3e9e1;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          400 17px/1.65 Inter,
+          system-ui,
+          -apple-system,
+          sans-serif;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-weight: 600;
+        line-height: 1.15;
+        margin: 0 0 0.5em;
+      }
+      h1 {
+        font-size: clamp(2.4rem, 6vw, 3.8rem);
+      }
+      h2 {
+        font-size: clamp(1.9rem, 4vw, 2.6rem);
+        text-align: center;
+      }
+      h3 {
+        font-size: 1.6rem;
+      }
+      p {
+        margin: 0 0 1em;
+      }
+      a {
+        color: var(--accent-dark);
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      section {
+        padding: 72px 0;
+      }
+      .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        font-size: 0.78rem;
+        color: var(--accent-dark);
+        font-weight: 600;
+        text-align: center;
+        margin-bottom: 0.6em;
+      }
+      .lead {
+        color: var(--muted);
+        font-size: 1.1rem;
+        max-width: 640px;
+        margin: 0 auto 1.5em;
+        text-align: center;
+      }
 
-  nav { padding: 20px 0; }
-  nav .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-  .logo { font-family: "Cormorant Garamond", serif; font-size: 1.6rem; font-weight: 600; text-decoration: none; color: var(--ink); }
-  .logo span { color: var(--accent); font-style: italic; }
+      nav {
+        padding: 20px 0;
+      }
+      nav .wrap {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+      }
+      .logo {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.6rem;
+        font-weight: 600;
+        text-decoration: none;
+        color: var(--ink);
+      }
+      .logo span {
+        color: var(--accent);
+        font-style: italic;
+      }
 
-  .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 600; font-size: .98rem; transition: background .2s; border: 0; cursor: pointer; }
-  .btn:hover { background: var(--accent-dark); }
-  .btn.ghost { background: transparent; color: var(--accent-dark); border: 1.5px solid var(--accent); }
-  .btn.ghost:hover { background: var(--soft); }
-  .btn.small { padding: 9px 18px; font-size: .9rem; }
-  .nav-right { display: flex; align-items: center; gap: 14px; }
-  .ig { color: var(--accent-dark); display: inline-flex; padding: 6px; border-radius: 50%; transition: background .2s; }
-  .ig:hover { background: var(--soft); }
-  .ig-line a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 500; }
+      .btn {
+        display: inline-block;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        padding: 14px 28px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 0.98rem;
+        transition: background 0.2s;
+        border: 0;
+        cursor: pointer;
+      }
+      .btn:hover {
+        background: var(--accent-dark);
+      }
+      .btn.ghost {
+        background: transparent;
+        color: var(--accent-dark);
+        border: 1.5px solid var(--accent);
+      }
+      .btn.ghost:hover {
+        background: var(--soft);
+      }
+      .btn.small {
+        padding: 9px 18px;
+        font-size: 0.9rem;
+      }
+      .nav-right {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .ig {
+        color: var(--accent-dark);
+        display: inline-flex;
+        padding: 6px;
+        border-radius: 50%;
+        transition: background 0.2s;
+      }
+      .ig:hover {
+        background: var(--soft);
+      }
+      .ig-line a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+        font-weight: 500;
+      }
 
-  .hero { text-align: center; padding: 56px 0 80px; }
-  .hero p.lead { font-size: 1.2rem; }
-  .hero .ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-  .badge { display: inline-block; background: var(--soft); color: var(--accent-dark); padding: 6px 14px; border-radius: 999px; font-size: .85rem; font-weight: 500; margin-bottom: 22px; }
+      .hero {
+        text-align: center;
+        padding: 56px 0 80px;
+      }
+      .hero p.lead {
+        font-size: 1.2rem;
+      }
+      .hero .ctas {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .badge {
+        display: inline-block;
+        background: var(--soft);
+        color: var(--accent-dark);
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        margin-bottom: 22px;
+      }
 
-  .why { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .why p { max-width: 680px; margin: 0 auto 1em; text-align: center; color: var(--muted); }
-  .who { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 24px; }
-  .who span { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: .9rem; background: var(--bg); }
+      .why {
+        background: var(--card);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+      .why p {
+        max-width: 680px;
+        margin: 0 auto 1em;
+        text-align: center;
+        color: var(--muted);
+      }
+      .who {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 24px;
+      }
+      .who span {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 6px 14px;
+        font-size: 0.9rem;
+        background: var(--bg);
+      }
 
-  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 36px; }
-  .step { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
-  .step .num { font-family: "Cormorant Garamond", serif; font-size: 2.2rem; color: var(--accent); line-height: 1; }
-  .step h3 { font-size: 1.35rem; margin: 10px 0 6px; }
-  .step p { color: var(--muted); font-size: .95rem; margin: 0; }
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        margin-top: 36px;
+      }
+      .step {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 26px;
+      }
+      .step .num {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 2.2rem;
+        color: var(--accent);
+        line-height: 1;
+      }
+      .step h3 {
+        font-size: 1.35rem;
+        margin: 10px 0 6px;
+      }
+      .step p {
+        color: var(--muted);
+        font-size: 0.95rem;
+        margin: 0;
+      }
 
-  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; margin-top: 36px; }
-  .plan { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 32px; display: flex; flex-direction: column; position: relative; }
-  .plan.featured { border: 2px solid var(--accent); }
-  .plan .tag { position: absolute; top: -13px; left: 32px; background: var(--accent); color: #fff; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 4px 12px; border-radius: 999px; }
-  .price { font-family: "Cormorant Garamond", serif; font-size: 3rem; font-weight: 600; line-height: 1; }
-  .price s { font-size: 1.5rem; color: var(--muted); margin-left: 8px; font-weight: 500; }
-  .price-note { color: var(--accent-dark); font-size: .88rem; font-weight: 500; margin: 6px 0 20px; }
-  .plan ul { list-style: none; padding: 0; margin: 0 0 26px; flex: 1; }
-  .plan li { padding: 7px 0 7px 26px; position: relative; border-bottom: 1px dashed var(--line); font-size: .96rem; }
-  .plan li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
-  .plan .btn { text-align: center; }
+      .plans {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+        gap: 24px;
+        margin-top: 36px;
+      }
+      .plan {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+      }
+      .plan.featured {
+        border: 2px solid var(--accent);
+      }
+      .plan .tag {
+        position: absolute;
+        top: -13px;
+        left: 32px;
+        background: var(--accent);
+        color: #fff;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 4px 12px;
+        border-radius: 999px;
+      }
+      .price {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 3rem;
+        font-weight: 600;
+        line-height: 1;
+      }
+      .price s {
+        font-size: 1.5rem;
+        color: var(--muted);
+        margin-left: 8px;
+        font-weight: 500;
+      }
+      .price-note {
+        color: var(--accent-dark);
+        font-size: 0.88rem;
+        font-weight: 500;
+        margin: 6px 0 20px;
+      }
+      .plan ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 26px;
+        flex: 1;
+      }
+      .plan li {
+        padding: 7px 0 7px 26px;
+        position: relative;
+        border-bottom: 1px dashed var(--line);
+        font-size: 0.96rem;
+      }
+      .plan li::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: var(--accent);
+        font-weight: 600;
+      }
+      .plan .btn {
+        text-align: center;
+      }
 
-  .addons { max-width: 720px; margin: 40px auto 0; background: var(--soft); border-radius: 16px; padding: 26px 30px; }
-  .addons h3 { font-size: 1.4rem; }
-  .addons ul { margin: 0; padding-left: 20px; }
-  .addons li { margin: 6px 0; font-size: .96rem; }
+      .addons {
+        max-width: 720px;
+        margin: 40px auto 0;
+        background: var(--soft);
+        border-radius: 16px;
+        padding: 26px 30px;
+      }
+      .addons h3 {
+        font-size: 1.4rem;
+      }
+      .addons ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+      .addons li {
+        margin: 6px 0;
+        font-size: 0.96rem;
+      }
 
-  .samples { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .sample-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px; margin-top: 36px; }
-  .sample { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--bg); }
-  .sample header { padding: 18px 22px; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 12px; }
-  .avatar { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 1.2rem; color: #fff; flex: none; }
-  .sample header strong { display: block; font-size: .95rem; }
-  .sample header small { color: var(--muted); font-size: .8rem; }
-  .photo-note { background: var(--soft); color: var(--muted); font-size: .82rem; padding: 10px 22px; font-style: italic; }
-  .sample-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--soft); }
-  .caption { padding: 18px 22px; font-size: .94rem; }
-  .caption p { margin-bottom: .7em; }
-  .tags { color: var(--accent-dark); font-size: .82rem; word-spacing: 4px; }
-  .disclaimer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 22px; }
+      .samples {
+        background: var(--card);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+      .sample-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+        gap: 24px;
+        margin-top: 36px;
+      }
+      .sample {
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        overflow: hidden;
+        background: var(--bg);
+      }
+      .sample header {
+        padding: 18px 22px;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 600;
+        font-size: 1.2rem;
+        color: #fff;
+        flex: none;
+      }
+      .sample header strong {
+        display: block;
+        font-size: 0.95rem;
+      }
+      .sample header small {
+        color: var(--muted);
+        font-size: 0.8rem;
+      }
+      .photo-note {
+        background: var(--soft);
+        color: var(--muted);
+        font-size: 0.82rem;
+        padding: 10px 22px;
+        font-style: italic;
+      }
+      .sample-photo {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        background: var(--soft);
+      }
+      .caption {
+        padding: 18px 22px;
+        font-size: 0.94rem;
+      }
+      .caption p {
+        margin-bottom: 0.7em;
+      }
+      .tags {
+        color: var(--accent-dark);
+        font-size: 0.82rem;
+        word-spacing: 4px;
+      }
+      .disclaimer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-top: 22px;
+      }
 
-  .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 36px; }
-  .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 26px 28px; }
-  .box h3 { font-size: 1.4rem; }
-  .box ul { padding-left: 20px; margin: 0; }
-  .box li { margin: 6px 0; font-size: .96rem; }
-  .honest { max-width: 680px; margin: 28px auto 0; text-align: center; color: var(--muted); font-size: .95rem; }
+      .two-col {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 24px;
+        margin-top: 36px;
+      }
+      .box {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 26px 28px;
+      }
+      .box h3 {
+        font-size: 1.4rem;
+      }
+      .box ul {
+        padding-left: 20px;
+        margin: 0;
+      }
+      .box li {
+        margin: 6px 0;
+        font-size: 0.96rem;
+      }
+      .honest {
+        max-width: 680px;
+        margin: 28px auto 0;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
 
-  .faq { max-width: 720px; margin: 36px auto 0; }
-  details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin-bottom: 12px; }
-  summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
-  summary::-webkit-details-marker { display: none; }
-  summary::after { content: "+"; color: var(--accent); font-size: 1.3rem; line-height: 1; }
-  details[open] summary::after { content: "–"; }
-  details p { margin: 12px 0 0; color: var(--muted); font-size: .96rem; }
+      .faq {
+        max-width: 720px;
+        margin: 36px auto 0;
+      }
+      details {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 18px 22px;
+        margin-bottom: 12px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary::after {
+        content: "+";
+        color: var(--accent);
+        font-size: 1.3rem;
+        line-height: 1;
+      }
+      details[open] summary::after {
+        content: "–";
+      }
+      details p {
+        margin: 12px 0 0;
+        color: var(--muted);
+        font-size: 0.96rem;
+      }
 
-  .final { text-align: center; }
-  .final .box { max-width: 640px; margin: 0 auto; padding: 40px 32px; }
-  .final .email { font-weight: 600; word-break: break-all; }
+      .final {
+        text-align: center;
+      }
+      .final .box {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 40px 32px;
+      }
+      .final .email {
+        font-weight: 600;
+        word-break: break-all;
+      }
 
-  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 32px 0 48px; }
+      footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+        padding: 32px 0 48px;
+      }
 
-  @media (max-width: 600px) {
-    section { padding: 56px 0; }
-    .plan { padding: 26px 22px; }
-    .hero { padding: 32px 0 56px; }
-  }
-</style>
-</head>
-<body>
-
-<nav>
-  <div class="wrap">
-    <a href="#" class="logo">Planned <span>&amp;</span> Posted</a>
-    <div class="nav-right">
-      <a href="https://www.instagram.com/planned.and.posted/" class="ig" target="_blank" rel="noopener" aria-label="Planned &amp; Posted on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-  <a href="https://forms.gle/Cpngmhyh1R3o48LX9" class="btn small" target="_blank" rel="noopener">Book a spot</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div class="badge">Founding client pricing · only 5 spots · book by Dec 10</div>
-    <h1>Stay visible online.<br>We'll write the posts.</h1>
-    <p class="lead">A full month of social posts, Google Business updates and a customer email, written in your voice for your local business. It takes about 15 minutes of your time.</p>
-    <div class="ctas">
-      <a href="#packages" class="btn">See packages</a>
-      <a href="#samples" class="btn ghost">See a sample</a>
-    </div>
-  </div>
-</header>
-
-<section class="why">
-  <div class="wrap">
-    <div class="eyebrow">Why it matters</div>
-    <h2>Customers check before they call</h2>
-    <p>Before someone books a cleaning, a facial or a furnace repair, they look you up on Google, Instagram and Facebook. A profile that hasn't been updated in months can make a great business look closed.</p>
-    <p>Keeping it fresh is a real job, and it's usually the first thing that slips when you're busy serving customers. We take it off your plate.</p>
-    <div class="who">
-      <span>Med spas</span><span>Dental offices</span><span>Chiropractors</span><span>HVAC &amp; plumbing</span><span>Cleaning services</span><span>Salons &amp; barbers</span><span>Gyms &amp; studios</span>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">How it works</div>
-    <h2>Four simple steps</h2>
-    <div class="steps">
-      <div class="step"><div class="num">1</div><h3>Quick intake</h3><p>A 15-minute form: your services, your customers, how you like to sound, and what's coming up. Share photos if you'd like posts matched to them.</p></div>
-      <div class="step"><div class="num">2</div><h3>We write</h3><p>In 2 to 3 business days you get a content calendar plus every post, Google update and email.</p></div>
-      <div class="step"><div class="num">3</div><h3>You review</h3><p>One round of edits is included. Tell us what to change and we'll fix it within 1 business day.</p></div>
-      <div class="step"><div class="num">4</div><h3>You post</h3><p>Copy, paste, publish. Or schedule the whole month in one sitting with Meta Business Suite (free).</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="packages" style="padding-top:0">
-  <div class="wrap">
-    <div class="eyebrow">Packages</div>
-    <h2>Pick your month</h2>
-    <p class="lead">Founding client prices are for our first 5 clients who book by December 10.</p>
-    <div class="plans">
-      <div class="plan">
-        <h3>Starter</h3>
-        <div class="price">$120<s>$150</s></div>
-        <div class="price-note">Founding client price</div>
-        <ul>
-          <li>12 Instagram / Facebook posts (3 per week)</li>
-          <li>Captions written in your voice</li>
-          <li>Local hashtag sets</li>
-          <li>4 Google Business Profile posts</li>
-          <li>Content calendar</li>
-          <li>1 round of edits</li>
-        </ul>
-        <a class="btn ghost" href="https://forms.gle/Cpngmhyh1R3o48LX9" target="_blank" rel="noopener">Book Starter</a>
-      </div>
-      <div class="plan featured">
-        <div class="tag">Most popular</div>
-        <h3>Full Month</h3>
-        <div class="price">$200<s>$250</s></div>
-        <div class="price-note">Founding client price</div>
-        <ul>
-          <li>20 Instagram / Facebook posts (5 per week)</li>
-          <li>Captions written in your voice</li>
-          <li>Local hashtag sets</li>
-          <li>8 Google Business Profile posts</li>
-          <li>1 customer email newsletter, ready to paste</li>
-          <li>Content calendar with photo matching</li>
-          <li>1 round of edits</li>
-        </ul>
-        <a class="btn" href="https://forms.gle/Cpngmhyh1R3o48LX9" target="_blank" rel="noopener">Book Full Month</a>
-      </div>
-    </div>
-
-    <div class="addons">
-      <h3>Add-ons &amp; options</h3>
-      <ul>
-        <li><strong>3-month plan:</strong> Starter $330 or Full Month $550</li>
-        <li><strong>Google Business posts only</strong> (4 posts, a good first step): $40</li>
-        <li><strong>Extra email newsletter:</strong> $60 each</li>
-        <li><strong>Review reply pack</strong> (replies to your 10 latest Google reviews): $50</li>
-        <li><strong>Website "About" + "Services" copy:</strong> $100, or $75 with a package</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="samples" class="samples">
-  <div class="wrap">
-    <div class="eyebrow">Samples</div>
-    <h2>What a month looks like</h2>
-    <p class="lead">A few pieces from two sample packages.</p>
-    <div class="sample-grid">
-
-      <article class="sample">
-        <header>
-          <div class="avatar" style="background:#4f8a8b">B</div>
-          <div><strong>Brightside Family Dental</strong><small>Sample dental office · Instagram post</small></div>
-        </header>
-        <img class="sample-photo" src="images/sample-dental-post.png" alt="Sample graphic post: Your dental benefits reset January 1" loading="lazy" width="1200" height="900">
-        <div class="caption">
-          <p>Quick reminder: most dental insurance plans reset on January 1. If you haven't had your cleanings this year, the benefits you've already paid for may not carry over.</p>
-          <p>We still have openings before the holidays. Book online (link in bio) or give us a call, and we'll check your coverage for you.</p>
-          <div class="tags">#sacramentodentist #familydentist #dentalinsurance #yearendbenefits</div>
+      @media (max-width: 600px) {
+        section {
+          padding: 56px 0;
+        }
+        .plan {
+          padding: 26px 22px;
+        }
+        .hero {
+          padding: 32px 0 56px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <a href="#" class="logo">Planned <span>&amp;</span> Posted</a>
+        <div class="nav-right">
+          <a
+            href="https://www.instagram.com/planned.and.posted/"
+            class="ig"
+            target="_blank"
+            rel="noopener"
+            aria-label="Planned &amp; Posted on Instagram"
+            ><svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle
+                cx="17.5"
+                cy="6.5"
+                r="1"
+                fill="currentColor"
+                stroke="none" /></svg
+          ></a>
+          <a
+            href="https://forms.gle/Cpngmhyh1R3o48LX9"
+            class="btn small"
+            target="_blank"
+            rel="noopener"
+            >Book a spot</a
+          >
         </div>
-      </article>
-
-      <article class="sample">
-        <header>
-          <div class="avatar" style="background:#3d5a80">S</div>
-          <div><strong>Summit Comfort Heating &amp; Air</strong><small>Sample HVAC company · Instagram post</small></div>
-        </header>
-        <img class="sample-photo" src="images/sample-hvac-post.png" alt="Sample graphic post: 3 signs your furnace needs attention" loading="lazy" width="1200" height="900">
-        <div class="caption">
-          <p>Three things worth a call: a burning smell that doesn't fade after a few minutes, rooms that never get warm, and clicking or banging when it starts up.</p>
-          <p>A little dust smell on the first cold day is normal. If it hangs around, let us take a look. Book online through the link in bio.</p>
-          <div class="tags">#orangecountyhvac #furnacerepair #hvactips #ochomeowners</div>
-        </div>
-      </article>
-
-      <article class="sample">
-        <header>
-          <div class="avatar" style="background:#3d5a80">S</div>
-          <div><strong>Summit Comfort Heating &amp; Air</strong><small>Sample HVAC company · Google Business post</small></div>
-        </header>
-        <div class="caption">
-          <p>Winter furnace tune-ups are now available across Orange County. Our technicians clean and inspect your system, test safety controls and let you know about any issues before they become a no-heat emergency. Same-week appointments are available.</p>
-          <div class="tags">Button: Book</div>
-        </div>
-      </article>
-
-      <article class="sample">
-        <header>
-          <div class="avatar" style="background:#4f8a8b">B</div>
-          <div><strong>Brightside Family Dental</strong><small>Sample dental office · Customer email</small></div>
-        </header>
-        <div class="caption">
-          <p><strong>Subject:</strong> Your benefits reset Jan 1 (quick reminder)</p>
-          <p>Hi Jamie, a quick one before the holidays get busy.</p>
-          <p><strong>Use it before you lose it.</strong> Most dental insurance plans reset on January 1. If you haven't had your cleanings this year, there's still time. Reply to this email or book online and we'll check your coverage for you.</p>
-          <p><strong>Holiday hours.</strong> We're closed Dec 24 to 26 and Jan 1. Dental emergency over the break? Call our main line and follow the prompts.</p>
-          <div class="tags">Button: Book online</div>
-        </div>
-      </article>
-
-    </div>
-    <p class="disclaimer">Brightside Family Dental and Summit Comfort Heating &amp; Air are sample businesses created to show our work. Ask us for the full sample packages.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">The details</div>
-    <h2>What you get</h2>
-    <div class="two-col">
-      <div class="box">
-        <h3>Included</h3>
-        <ul>
-          <li>Written content in your voice, ready to paste</li>
-          <li>Social captions, hashtags and Google Business posts</li>
-          <li>A customer email newsletter (Full Month)</li>
-          <li>A calendar that says what to post and when</li>
-          <li>One round of edits</li>
-        </ul>
       </div>
-      <div class="box">
-        <h3>Not included</h3>
-        <ul>
-          <li>Logging into your accounts or posting for you</li>
-          <li>Photography</li>
-          <li>Paid ads</li>
-        </ul>
+    </nav>
+
+    <header class="hero">
+      <div class="wrap">
+        <div class="badge">
+          Founding client pricing · only 5 spots · book by Dec 10
+        </div>
+        <h1>Stay visible online.<br />We'll write the posts.</h1>
+        <p class="lead">
+          A full month of social posts, Google Business updates and a customer
+          email, written in your voice for your local business. It takes about
+          15 minutes of your time.
+        </p>
+        <div class="ctas">
+          <a href="#packages" class="btn">See packages</a>
+          <a href="#samples" class="btn ghost">See a sample</a>
+        </div>
       </div>
-    </div>
-    <p class="honest"><strong>An honest note:</strong> consistent posting helps customers find you and trust you, but nobody can promise a set number of followers, calls or rankings. What we can promise is a month of good content, ready to go, with about 15 minutes of your time.</p>
-  </div>
-</section>
+    </header>
 
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="eyebrow">FAQ</div>
-    <h2>Questions</h2>
-    <div class="faq">
-      <details>
-        <summary>Will it sound like us?</summary>
-        <p>We build a short voice guide from your intake form and past posts. The edit round is there to tune anything that feels off. Most clients only need small tweaks after the first month.</p>
-      </details>
-      <details>
-        <summary>How is it written?</summary>
-        <p>A person writes and edits every piece for your business, details and tone. We use AI tools to help with drafting and research, and nothing goes out unedited. You approve everything before it's posted.</p>
-      </details>
-      <details>
-        <summary>Can you write for medical, dental or technical businesses?</summary>
-        <p>Yes, in plain, general language. We never make clinical claims or promise results, and anything specific is marked for you to confirm before it's posted.</p>
-      </details>
-      <details>
-        <summary>How do I pay?</summary>
-        <p>By Zelle. After you fill out the intake form, we'll email you the Zelle details the same day. We start writing as soon as payment arrives.</p>
-      </details>
-      <details>
-        <summary>How fast will I get it?</summary>
-        <p>Within 2 to 3 business days of receiving your intake form.</p>
-      </details>
-      <details>
-        <summary>What if I don't like it?</summary>
-        <p>Tell us within 7 days of delivery. If the edit round doesn't fix it, we'll refund you.</p>
-      </details>
-    </div>
-  </div>
-</section>
+    <section class="why">
+      <div class="wrap">
+        <div class="eyebrow">Why it matters</div>
+        <h2>Customers check before they call</h2>
+        <p>
+          Before someone books a cleaning, a facial or a furnace repair, they
+          look you up on Google, Instagram and Facebook. A profile that hasn't
+          been updated in months can make a great business look closed.
+        </p>
+        <p>
+          Keeping it fresh is a real job, and it's usually the first thing that
+          slips when you're busy serving customers. We take it off your plate.
+        </p>
+        <div class="who">
+          <span>Med spas</span><span>Dental offices</span
+          ><span>Chiropractors</span><span>HVAC &amp; plumbing</span
+          ><span>Cleaning services</span><span>Salons &amp; barbers</span
+          ><span>Gyms &amp; studios</span>
+        </div>
+      </div>
+    </section>
 
-<section id="book" class="final" style="padding-top:0">
-  <div class="wrap">
-    <div class="box">
-      <h2>Ready to take posting off your plate?</h2>
-      <p style="color:var(--muted)">Fill out the 15-minute intake form and pick your package. We'll email you Zelle details the same day and start writing as soon as payment arrives.</p>
-      <p><a class="btn" href="https://forms.gle/Cpngmhyh1R3o48LX9" target="_blank" rel="noopener">Book your spot</a></p>
-      <p style="color:var(--muted);font-size:.9rem;margin-bottom:.3em">Questions first? Email us:</p>
-      <p class="email"><a href="mailto:planned.and.posted@gmail.com">planned.and.posted@gmail.com</a></p>
-      <p class="ig-line"><a href="https://www.instagram.com/planned.and.posted/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg> Follow along @planned.and.posted</a></p>
-    </div>
-  </div>
-</section>
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">How it works</div>
+        <h2>Four simple steps</h2>
+        <div class="steps">
+          <div class="step">
+            <div class="num">1</div>
+            <h3>Quick intake</h3>
+            <p>
+              A 15-minute form: your services, your customers, how you like to
+              sound, and what's coming up. Share photos if you'd like posts
+              matched to them.
+            </p>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h3>We write</h3>
+            <p>
+              In 2 to 3 business days you get a content calendar plus every
+              post, Google update and email.
+            </p>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h3>You review</h3>
+            <p>
+              One round of edits is included. Tell us what to change and we'll
+              fix it within 1 business day.
+            </p>
+          </div>
+          <div class="step">
+            <div class="num">4</div>
+            <h3>You post</h3>
+            <p>
+              Copy, paste, publish. Or schedule the whole month in one sitting
+              with Meta Business Suite (free).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<footer>© 2026 Planned &amp; Posted · Done-for-you content for local businesses · <a href="https://www.instagram.com/planned.and.posted/" target="_blank" rel="noopener">Instagram</a></footer>
+    <section id="packages" style="padding-top: 0">
+      <div class="wrap">
+        <div class="eyebrow">Packages</div>
+        <h2>Pick your month</h2>
+        <p class="lead">
+          Founding client prices are for our first 5 clients who book by
+          December 10.
+        </p>
+        <div class="plans">
+          <div class="plan">
+            <h3>Starter</h3>
+            <div class="price">$120<s>$150</s></div>
+            <div class="price-note">Founding client price</div>
+            <ul>
+              <li>12 Instagram / Facebook posts (3 per week)</li>
+              <li>Captions written in your voice</li>
+              <li>Local hashtag sets</li>
+              <li>4 Google Business Profile posts</li>
+              <li>Content calendar</li>
+              <li>1 round of edits</li>
+            </ul>
+            <a
+              class="btn ghost"
+              href="https://forms.gle/Cpngmhyh1R3o48LX9"
+              target="_blank"
+              rel="noopener"
+              >Book Starter</a
+            >
+          </div>
+          <div class="plan featured">
+            <div class="tag">Most popular</div>
+            <h3>Full Month</h3>
+            <div class="price">$200<s>$250</s></div>
+            <div class="price-note">Founding client price</div>
+            <ul>
+              <li>20 Instagram / Facebook posts (5 per week)</li>
+              <li>Captions written in your voice</li>
+              <li>Local hashtag sets</li>
+              <li>8 Google Business Profile posts</li>
+              <li>1 customer email newsletter, ready to paste</li>
+              <li>Content calendar with photo matching</li>
+              <li>1 round of edits</li>
+            </ul>
+            <a
+              class="btn"
+              href="https://forms.gle/Cpngmhyh1R3o48LX9"
+              target="_blank"
+              rel="noopener"
+              >Book Full Month</a
+            >
+          </div>
+        </div>
 
+        <div class="addons">
+          <h3>Add-ons &amp; options</h3>
+          <ul>
+            <li>
+              <strong>3-month plan:</strong> Starter $330 or Full Month $550
+            </li>
+            <li>
+              <strong>Google Business posts only</strong> (4 posts, a good first
+              step): $40
+            </li>
+            <li><strong>Extra email newsletter:</strong> $60 each</li>
+            <li>
+              <strong>Review reply pack</strong> (replies to your 10 latest
+              Google reviews): $50
+            </li>
+            <li>
+              <strong>Website "About" + "Services" copy:</strong> $100, or $75
+              with a package
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-</body>
+    <section id="samples" class="samples">
+      <div class="wrap">
+        <div class="eyebrow">Samples</div>
+        <h2>What a month looks like</h2>
+        <p class="lead">A few pieces from two sample packages.</p>
+        <div class="sample-grid">
+          <article class="sample">
+            <header>
+              <div class="avatar" style="background: #4f8a8b">B</div>
+              <div>
+                <strong>Brightside Family Dental</strong
+                ><small>Sample dental office · Instagram post</small>
+              </div>
+            </header>
+            <img
+              class="sample-photo"
+              src="images/sample-dental-post.png"
+              alt="Sample graphic post: Your dental benefits reset January 1"
+              loading="lazy"
+              width="1200"
+              height="900" />
+            <div class="caption">
+              <p>
+                Quick reminder: most dental insurance plans reset on January 1.
+                If you haven't had your cleanings this year, the benefits you've
+                already paid for may not carry over.
+              </p>
+              <p>
+                We still have openings before the holidays. Book online (link in
+                bio) or give us a call, and we'll check your coverage for you.
+              </p>
+              <div class="tags">
+                #sacramentodentist #familydentist #dentalinsurance
+                #yearendbenefits
+              </div>
+            </div>
+          </article>
+
+          <article class="sample">
+            <header>
+              <div class="avatar" style="background: #3d5a80">S</div>
+              <div>
+                <strong>Summit Comfort Heating &amp; Air</strong
+                ><small>Sample HVAC company · Instagram post</small>
+              </div>
+            </header>
+            <img
+              class="sample-photo"
+              src="images/sample-hvac-post.png"
+              alt="Sample graphic post: 3 signs your furnace needs attention"
+              loading="lazy"
+              width="1200"
+              height="900" />
+            <div class="caption">
+              <p>
+                Three things worth a call: a burning smell that doesn't fade
+                after a few minutes, rooms that never get warm, and clicking or
+                banging when it starts up.
+              </p>
+              <p>
+                A little dust smell on the first cold day is normal. If it hangs
+                around, let us take a look. Book online through the link in bio.
+              </p>
+              <div class="tags">
+                #orangecountyhvac #furnacerepair #hvactips #ochomeowners
+              </div>
+            </div>
+          </article>
+
+          <article class="sample">
+            <header>
+              <div class="avatar" style="background: #4f8a8b">B</div>
+              <div>
+                <strong>Brightside Family Dental</strong
+                ><small>Sample dental office · Customer email</small>
+              </div>
+            </header>
+            <div class="caption">
+              <p>
+                <strong>Subject:</strong> Your benefits reset Jan 1 (quick
+                reminder)
+              </p>
+              <p>Hi Jamie, a quick one before the holidays get busy.</p>
+              <p>
+                <strong>Use it before you lose it.</strong> Most dental
+                insurance plans reset on January 1. If you haven't had your
+                cleanings this year, there's still time. Reply to this email or
+                book online and we'll check your coverage for you.
+              </p>
+              <p>
+                <strong>Holiday hours.</strong> We're closed Dec 24 to 26 and
+                Jan 1. Dental emergency over the break? Call our main line and
+                follow the prompts.
+              </p>
+              <div class="tags">Button: Book online</div>
+            </div>
+          </article>
+
+          <article class="sample">
+            <header>
+              <div class="avatar" style="background: #3d5a80">S</div>
+              <div>
+                <strong>Summit Comfort Heating &amp; Air</strong
+                ><small>Sample HVAC company · Google Business post</small>
+              </div>
+            </header>
+            <div class="caption">
+              <p>
+                Winter furnace tune-ups are now available across Orange County.
+                Our technicians clean and inspect your system, test safety
+                controls and let you know about any issues before they become a
+                no-heat emergency. Same-week appointments are available.
+              </p>
+              <div class="tags">Button: Book</div>
+            </div>
+          </article>
+        </div>
+        <p class="disclaimer">
+          Brightside Family Dental and Summit Comfort Heating &amp; Air are
+          sample businesses created to show our work. Ask us for the full sample
+          packages.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">The details</div>
+        <h2>What you get</h2>
+        <div class="two-col">
+          <div class="box">
+            <h3>Included</h3>
+            <ul>
+              <li>Written content in your voice, ready to paste</li>
+              <li>Social captions, hashtags and Google Business posts</li>
+              <li>A customer email newsletter (Full Month)</li>
+              <li>A calendar that says what to post and when</li>
+              <li>One round of edits</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Not included</h3>
+            <ul>
+              <li>Logging into your accounts or posting for you</li>
+              <li>Photography</li>
+              <li>Paid ads</li>
+            </ul>
+          </div>
+        </div>
+        <p class="honest">
+          <strong>An honest note:</strong> consistent posting helps customers
+          find you and trust you, but nobody can promise a set number of
+          followers, calls or rankings. What we can promise is a month of good
+          content, ready to go, with about 15 minutes of your time.
+        </p>
+      </div>
+    </section>
+
+    <section style="padding-top: 0">
+      <div class="wrap">
+        <div class="eyebrow">FAQ</div>
+        <h2>Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Will it sound like us?</summary>
+            <p>
+              We build a short voice guide from your intake form and past posts.
+              The edit round is there to tune anything that feels off. Most
+              clients only need small tweaks after the first month.
+            </p>
+          </details>
+          <details>
+            <summary>How is it written?</summary>
+            <p>
+              A person writes and edits every piece for your business, details
+              and tone. We use AI tools to help with drafting and research, and
+              nothing goes out unedited. You approve everything before it's
+              posted.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Can you write for medical, dental or technical businesses?
+            </summary>
+            <p>
+              Yes, in plain, general language. We never make clinical claims or
+              promise results, and anything specific is marked for you to
+              confirm before it's posted.
+            </p>
+          </details>
+          <details>
+            <summary>How do I pay?</summary>
+            <p>
+              By Zelle. After you fill out the intake form, we'll email you the
+              Zelle details the same day. We start writing as soon as payment
+              arrives.
+            </p>
+          </details>
+          <details>
+            <summary>How fast will I get it?</summary>
+            <p>Within 2 to 3 business days of receiving your intake form.</p>
+          </details>
+          <details>
+            <summary>What if I don't like it?</summary>
+            <p>
+              Tell us within 7 days of delivery. If the edit round doesn't fix
+              it, we'll refund you.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="final" style="padding-top: 0">
+      <div class="wrap">
+        <div class="box">
+          <h2>Ready to take posting off your plate?</h2>
+          <p style="color: var(--muted)">
+            Fill out the 15-minute intake form and pick your package. We'll
+            email you Zelle details the same day and start writing as soon as
+            payment arrives.
+          </p>
+          <p>
+            <a
+              class="btn"
+              href="https://forms.gle/Cpngmhyh1R3o48LX9"
+              target="_blank"
+              rel="noopener"
+              >Book your spot</a
+            >
+          </p>
+          <p
+            style="
+              color: var(--muted);
+              font-size: 0.9rem;
+              margin-bottom: 0.3em;
+            ">
+            Questions first? Email us:
+          </p>
+          <p class="email">
+            <a href="mailto:planned.and.posted@gmail.com"
+              >planned.and.posted@gmail.com</a
+            >
+          </p>
+          <p class="ig-line">
+            <a
+              href="https://www.instagram.com/planned.and.posted/"
+              target="_blank"
+              rel="noopener"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle
+                  cx="17.5"
+                  cy="6.5"
+                  r="1"
+                  fill="currentColor"
+                  stroke="none" />
+              </svg>
+              Follow along @planned.and.posted</a
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Planned &amp; Posted · Done-for-you content for local businesses ·
+      <a
+        href="https://www.instagram.com/planned.and.posted/"
+        target="_blank"
+        rel="noopener"
+        >Instagram</a
+      >
+    </footer>
+  </body>
 </html>
